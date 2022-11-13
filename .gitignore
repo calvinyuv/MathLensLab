@@ -1,0 +1,18 @@
+# General ignores
+.DS_Store
+__pycache__/
+*.pyc
+
+# Editor metadata
+.vscode/
+.idea/
+
+# Data artifacts
+data/*.json
+
+# Logs and temp files
+logs/
+tmp/
+
+# Project guidance
+AGENTS.md
