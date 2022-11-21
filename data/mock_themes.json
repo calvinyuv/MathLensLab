@@ -1,0 +1,24 @@
+[
+  {
+    "id": "signal-lab",
+    "title": "Signal Labs",
+    "description": "Generate synthetic noise patterns that look like thought fragments.",
+    "difficulty": "medium",
+    "last_update": "2022-11-17",
+    "notes": [
+      "Need to model drifting baselines and recall previous jumps.",
+      "Add CLI flag for noise threshold sweep."
+    ]
+  },
+  {
+    "id": "tooling-sketch",
+    "title": "Tooling Sketches",
+    "description": "Sketch CLI helpers to dump sketches and save quick rollups.",
+    "difficulty": "easy",
+    "last_update": "2022-11-12",
+    "notes": [
+      "Start with a helper to format highlights into Markdown.",
+      "Consider an index of all CLI commands for 'next steps'."
+    ]
+  }
+]
